@@ -1,0 +1,6 @@
+AI AGENT URL RETRIEVAL TEST
+Version: v1-20261213-a7f3
+Format: plain text
+Purpose: Check whether Gemini Search AI can retrieve a directly supplied public GitHub file URL.
+Expected marker: PLAIN-PROBE-7Q4M
+This is synthetic test data only; it contains no personal or production information.
